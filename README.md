@@ -1,5 +1,3 @@
-# AI-Based-Diabetic-Retinopathy-Detection-System-
-
 <div align="center">
 
 # 👁️ Diabetic Retinopathy Detection System
